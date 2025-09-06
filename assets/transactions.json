@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1",
+    "name": "Grocery Shopping",
+    "amount": 85.75,
+    "date": "2023-10-15T14:30:00Z",
+    "status": "Pending"
+  },
+  {
+    "id": "2",
+    "name": "Electricity Bill",
+    "amount": 120.50,
+    "date": "2023-10-14T09:15:00Z",
+    "status": "Completed"
+  },
+  {
+    "id": "3",
+    "name": "Online Subscription",
+    "amount": 15.99,
+    "date": "2023-10-13T16:45:00Z",
+    "status": "Flagged for Review"
+  },
+  {
+    "id": "4",
+    "name": "Restaurant Dinner",
+    "amount": 67.80,
+    "date": "2023-10-12T20:30:00Z",
+    "status": "Completed"
+  },
+  {
+    "id": "5",
+    "name": "Book Purchase",
+    "amount": 24.99,
+    "date": "2023-10-11T11:20:00Z",
+    "status": "Pending"
+  },
+  {
+    "id": "6",
+    "name": "Phone Bill",
+    "amount": 45.00,
+    "date": "2023-10-10T08:00:00Z",
+    "status": "Flagged for Review"
+  },
+  {
+    "id": "7",
+    "name": "Coffee Shop",
+    "amount": 12.50,
+    "date": "2023-10-09T16:30:00Z",
+    "status": "Completed"
+  },
+  {
+    "id": "8",
+    "name": "Amazon Purchase",
+    "amount": 59.99,
+    "date": "2023-10-08T19:45:00Z",
+    "status": "Pending"
+  }
+]
